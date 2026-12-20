@@ -1,6 +1,0 @@
-# How much XP one bottle holds (fixed, exact). Thrown bottles give exactly this.
-xp-per-bottle: 10
-
-messages:
-  not-enough-xp: "&cYou need at least &e%xp% XP &cto fill a bottle."
-  filled: "&aFilled &e%count% &abottle(s) with &e%xp% XP&a."

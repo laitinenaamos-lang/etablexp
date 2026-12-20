@@ -1,5 +1,0 @@
-name: XPBottler
-version: 1.0.0
-main: me.xpbottler.XPBottler
-api-version: "1.21"
-description: Drain your XP into exact-value XP bottles at an enchanting table.

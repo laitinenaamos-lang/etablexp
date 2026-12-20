@@ -1,0 +1,3 @@
+# How much XP one bottle costs to fill AND gives when thrown (exact).
+# 7 matches vanilla's average (3-11). All thrown XP bottles give this amount.
+xp-per-bottle: 7
